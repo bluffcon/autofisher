@@ -35,7 +35,7 @@ On how to use the library for adding custom fishing loot, please loot at `#Custo
 
 
 ## Net Packs (Skins)
-You may obtain different looks for your nets through interacting with the game in different ways. They are given as Net Pack items - special items that if you interact with the net with one of these in your hand, the net will change its looks. Navigate through the Advancements tab to find out how to get each individual net pack! Currently there are 3 net packs available.
+You may obtain different looks for your nets through interacting with the game in different ways. They are given as Net Pack items - special items that if you interact with the net with one of these in your hand, the net will change its looks. Navigate through the Advancements tab to find out how to get each individual net pack! Currently these are the available skins:
 
 1. Default Look
 > Offers no gameplay changes. Its the default look of white strings and oak wood. Can be crafted in a Workbench (ArbiterLib) with paper and glow ink sacs.
@@ -56,8 +56,9 @@ You may obtain different looks for your nets through interacting with the game i
 > After catching fish, the cooldown applied on this net is reduced by 2% of max cooldown for every net (including this one) in a 3.5 block radius around it up to a 50% CD reduction. Cherry frame and magical colorful netting shifts colors from pink to blue. Can be crafted in a Workbench (ArbiterLib) using a Heart of the Sea and 8 dye around it IF you have the 'Skystone and Pillar' advancement (obtain Galaxy skin).
 
 7. Scary (Halloween 2026)
+> Cooldown reduced by 50% in scary biomes, such as swamps or dappled forests and pale gardens. A glitchy animated pale net. Made with any net pack in the middle and 8 Jack-o-Lanterns around in a Workbench (ArbiterLib).
 
-With more to come!
+With more to come! To see all recipes, use the [ArbiterJEI](https://modrinth.com/mod/arbiterjei) mod! It integrates ArbiterLib datapacks into Just Enough Items.
 
 
 ## Troubleshooting & FAQ
