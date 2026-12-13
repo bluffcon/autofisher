@@ -41,7 +41,7 @@ You may obtain different looks for your nets through interacting with the game i
 > Offers no gameplay changes. Its the default look of white strings and oak wood. Can be crafted in a Workbench (ArbiterLib) with paper and glow ink sacs.
 
 2. Seagrass
-> Always consumes max (3) bait when catching fish. Regular oak wood with green seagrass netting. Can be obtained only once by getting the "Overfed the Fish" advancement.
+> Always consumes max (3) bait when catching fish. Regular oak wood with green seagrass netting. Can be obtained by getting the "Overfed the Fish" advancement and then can be duplicated in a Workbench by surrounding this net pack with paper.
 
 3. Galaxy
 > When catching fish, has a 1% chance to spawn a phantom. Dark purple frame with black star-riddled netting and a pink inside. Can be obtained repeatedly by following the steps of the "Skystone and Pillar" advancement with a 20% chance.
@@ -76,7 +76,7 @@ With more to come! To see all recipes, use the [ArbiterJEI](https://modrinth.com
 
 - My configurations keep getting reset!
 
-> Set `.custom_settings` in `autofisher.settings` scoreboard to `1` to enable custom settings
+> Set score of `.custom_settings` in `autofisher.settings` scoreboard objective to `1` to enable custom settings
 
 
 ## Technical
