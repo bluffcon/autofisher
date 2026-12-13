@@ -1,47 +1,13 @@
 {
-  "type": "minecraft:block",
-  "pools": [
-    {
-      "bonus_rolls": 0,
-      "entries": [
+    "pools": [
         {
-          "type": "minecraft:item",
-          "name": "minecraft:poisonous_potato",
-          "modifier": {
-            "type": "set_components",
-            "components": {
-              "!food": {},
-              "!consumable": {},
-              "item_model": "arbiterlib:autofisher/net/pack_scary",
-              "item_name": {
-                "translate": "item.autofisher.skin_pack.scary"
-              },
-              "custom_data": {
-                "arbiterlib": {
-                  "namespace": "autofisher",
-                  "id": "skin_pack"
-                },
-                "autofisher": {
-                  "skin": "106"
-                }
-              },
-              "lore": [
+            "rolls": 1,
+            "entries": [
                 {
-                  "translate": "item.autofisher.skin_pack.scary.description",
-                  "color": "gray",
-                  "italic": false
-                },
-                {
-                  "translate": "id.autofisher.short",
-                  "color": "blue",
-                  "italic": false
+                    "type": "loot_table",
+                    "value": "autofisher:crafts/net_skin_packs/seasonal/scary"
                 }
-              ]
-            }
-          }
+            ]
         }
-      ],
-      "rolls": 1
-    }
-  ]
+    ]
 }

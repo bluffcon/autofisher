@@ -1,9 +1,13 @@
 {
     "values": [
         "autofisher:crafts/net",
-        "autofisher:crafts/empty_net_pack",
-        "autofisher:crafts/pride_net_pack",
-        "autofisher:crafts/trans_net_pack_preview",
-        "autofisher:crafts/scary_net_pack"
+        "autofisher:crafts/net_skin_packs/empty",
+        "autofisher:crafts/net_skin_packs/junkie",
+        "autofisher:crafts/net_skin_packs/empty",
+        "autofisher:crafts/net_skin_packs/seagrass",
+        "autofisher:crafts/net_skin_packs/space",
+        "autofisher:crafts/net_skin_packs/seasonal/pride",
+        "autofisher:crafts/net_skin_packs/seasonal/trans",
+        "autofisher:crafts/net_skin_packs/seasonal/scary"
     ]
 }

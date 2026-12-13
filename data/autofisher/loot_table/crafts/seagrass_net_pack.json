@@ -1,0 +1,17 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "loot_table",
+                    "value": "autofisher:crafts/net_skin_packs/seagrass",
+                    "modifier": {
+                        "type": "set_count",
+                        "count": 2
+                    }
+                }
+            ]
+        }
+    ]
+}

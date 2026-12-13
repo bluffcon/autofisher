@@ -11,5 +11,5 @@ scoreboard players operation .chance_out_of_1000 autofisher.customfish /= .custo
 
 execute if score .chance_out_of_1000 autofisher.customfish >= .customfish.max_allowed_against_vanilla_pool autofisher.settings run scoreboard players operation .chance_out_of_1000 autofisher.customfish = .customfish.max_allowed_against_vanilla_pool autofisher.settings
 
-execute store result score .random_roll autofisher.customfish run random value 0..1000
+execute store result score .random_roll autofisher.customfish run random value 1..1000
 execute if score .chance_out_of_1000 autofisher.customfish >= .random_roll autofisher.customfish run scoreboard players set .got autofisher.customfish 1
