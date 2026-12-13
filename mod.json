@@ -14,12 +14,12 @@
   "library": {
     "id": "arbiterlib",
     "modrinth_project_id": "aHzaVmyo",
-    "min_version": 20
+    "min_version": 33
   },
 
   "modrinth": {
     "project_id": "1tmO2x9W",
-    "game_versions": ["26.3"],
+    "game_versions": ["26.4"],
     "channel": "release",
     "environment": "server_only_client_optional"
   },
